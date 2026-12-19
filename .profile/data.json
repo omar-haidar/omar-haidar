@@ -1,13 +1,13 @@
 {
- "key": "32f2d2e2",
+ "key": "a2003467",
  "stars": 3,
- "contributions": 270,
+ "contributions": 271,
  "repos": 51,
  "followers": 5,
  "languages": [
   [
    "Java",
-   1746255
+   1745946
   ],
   [
    "HTML",
@@ -18,16 +18,16 @@
    14064
   ],
   [
-   "Kotlin",
-   13528
-  ],
-  [
    "C",
    7588
   ],
   [
    "CSS",
    7384
+  ],
+  [
+   "Kotlin",
+   5471
   ],
   [
    "JavaScript",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 7,
     "day": 19,
     "today": true
    }
